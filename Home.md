@@ -5,6 +5,8 @@
 **Epitopemap** is a web interface for running and visualising epitope predictions (currently MHC binding) and allow integrated analysis for entire proteomes. The app is designed to address the limitations of current web servers for epitope prediction. Limits on the sequence size which can be submitted to website servers generally only allows single protein analysis and thus precludes integrated analysis for a whole proteome.
 This application is built on the web2py platform. This manual does not give many web2py details since the application is meant to be usable without knowledge of the framework. Advanced users can consult the web2py book for details.
 
+See http://dmnfarrell.github.io/epitopemap/help.html for detailed help.
+
 ### References
 
 The following papers provide some background to the field:
